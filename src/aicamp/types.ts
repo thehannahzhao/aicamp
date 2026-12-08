@@ -96,6 +96,26 @@ export interface QASlideData extends BaseSlide {
   howToAsk?: LinkRef;
 }
 
+export interface Panelist {
+  name: string;
+  nickname?: string;
+  role?: string;
+  organisation?: string;
+  photo: ImageRef;
+  /** e.g. { label: 'LinkedIn', value: 'linkedin.com/in/…' } */
+  link?: LinkRef;
+}
+
+export interface PanelSlideData extends BaseSlide {
+  type: 'panel';
+  eyebrow: string;
+  title: string;
+  topic?: string;
+  /** 2–4 panelists. */
+  panelists: Panelist[];
+  howToAsk?: LinkRef;
+}
+
 export interface SpeakerSlideData extends BaseSlide {
   type: 'speaker';
   eyebrow: string;
@@ -108,6 +128,9 @@ export interface SpeakerSlideData extends BaseSlide {
   talkTitle: string;
   abstract?: string;
   bio?: string[];
+  /** Topic tags shown under the abstract. */
+  topics?: string[];
+  topicsLabel?: string;
   links?: LinkRef[];
 }
 
@@ -117,6 +140,7 @@ export type AICampSlide =
   | AppreciationSlideData
   | PartnerSlideData
   | QASlideData
+  | PanelSlideData
   | SpeakerSlideData;
 
 export interface EventDeck {

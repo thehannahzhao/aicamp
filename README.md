@@ -2,7 +2,7 @@
 
 An animated 1920×1080 (16:9) React presentation for AICamp Melbourne meetups. It is built on the [AutoDeck](https://github.com/Hundia/AutoDeck) template (MIT).
 
-**Slides:** Opening · 2026 photo recap · Community thank-you · Natural Velocity partnership · Q&A with John (Noodles) · Speaker intro (Vinh Loi Chau)
+**Slides:** Opening · 2026 photo recap · Community thank-you · Natural Velocity partnership · Panel (John McGiffin & Nadine "Noodles" Groves) · Tech talks (Vinh Loi Chau, Paul Baker)
 
 ## Run it on your laptop
 
@@ -48,7 +48,7 @@ The control pill in the bottom-right corner hides itself when the mouse is idle.
 - `public/brand/aicamp-logo.svg`: the official AICamp logo. Until it's there, a text wordmark is shown.
 - `public/partners/natural-velocity.svg`: the partner logo.
 - `public/photos/2026-recap/…`: recap photos (1–6; the layout adapts to the count).
-- `public/people/…`: portraits of John and Vinh.
+- `public/people/…`: portraits of the panelists and speakers.
 
 Use `focus: '50% 30%'` on a photo to keep faces in frame.
 

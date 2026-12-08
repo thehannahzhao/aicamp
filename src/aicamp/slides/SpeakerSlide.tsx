@@ -17,7 +17,7 @@ export default function SpeakerSlide({ data }: { data: SpeakerSlideData }) {
           </motion.div>
 
           <motion.div {...rise(reduced, 0.2, 32)} style={{ marginTop: 40 }}>
-            <Text as="h2" path="speaker.name" value={s.name} className="ac-display" style={{ fontSize: 136, margin: 0 }} />
+            <Text as="h2" path="speaker.name" value={s.name} className="ac-display" style={{ fontSize: 120, margin: 0 }} />
           </motion.div>
           <motion.div {...rise(reduced, 0.35)} className="flex items-center" style={{ marginTop: 24, gap: 16, fontSize: 30, color: 'var(--ac-text-2)' }}>
             <Text path="speaker.role" value={s.role} />
@@ -25,11 +25,22 @@ export default function SpeakerSlide({ data }: { data: SpeakerSlideData }) {
             <Text path="speaker.organisation" value={s.organisation} style={{ color: 'var(--ac-text)' }} />
           </motion.div>
 
-          <motion.div {...rise(reduced, 0.5)} style={{ marginTop: 56, paddingTop: 36, borderTop: '1px solid var(--ac-line)' }}>
+          <motion.div {...rise(reduced, 0.5)} style={{ marginTop: 44, paddingTop: 32, borderTop: '1px solid var(--ac-line)' }}>
             <span className="ac-mono" style={{ fontSize: 16, color: 'var(--ac-blue)' }}>Talk</span>
-            <Text as="h3" path="talkTitle" value={data.talkTitle} style={{ margin: '14px 0 0', fontSize: 52, fontWeight: 550, letterSpacing: '-0.03em', lineHeight: 1.1 }} />
-            <Text as="p" path="abstract" value={data.abstract} className="ac-body" style={{ margin: '22px 0 0', fontSize: 28 }} />
+            <Text as="h3" path="talkTitle" value={data.talkTitle} style={{ margin: '14px 0 0', fontSize: 46, fontWeight: 550, letterSpacing: '-0.03em', lineHeight: 1.1 }} />
+            <Text as="p" path="abstract" value={data.abstract} className="ac-body" style={{ margin: '20px 0 0', fontSize: 26, lineHeight: 1.45 }} />
           </motion.div>
+
+          {data.topics && data.topics.length > 0 && (
+            <motion.div {...rise(reduced, 0.75, 8)} className="flex items-center flex-wrap" style={{ marginTop: 32, gap: 10 }}>
+              <Text path="topicsLabel" value={data.topicsLabel ?? 'Covers'} className="ac-mono" style={{ fontSize: 14, marginRight: 8 }} />
+              {data.topics.map((t, i) => (
+                <span key={i} style={{ fontSize: 20, padding: '6px 16px', borderRadius: 999, border: '1px solid var(--ac-line-strong)', background: 'var(--ac-panel)', color: 'var(--ac-text-2)' }}>
+                  <Text path={`topics.${i}`} value={t} />
+                </span>
+              ))}
+            </motion.div>
+          )}
 
           {data.bio && data.bio.length > 0 && (
             <motion.ul variants={staggerParent(reduced, 0.08, 0.8)} initial="hidden" animate="show" className="flex flex-wrap" style={{ listStyle: 'none', padding: 0, margin: '36px 0 0', gap: 12 }}>
