@@ -25,7 +25,7 @@ export default function PartnerSlide({ data }: { data: PartnerSlideData }) {
           >
             <motion.div {...rise(reduced, 0.25, 16)}>
               <SlideIdContext.Provider value="deck">
-                <Logo logo={deck.logo} path="logo.src" height={72} />
+                <Logo logo={deck.logo} path="logo.src" height={64} />
               </SlideIdContext.Provider>
             </motion.div>
             <motion.span
@@ -38,7 +38,7 @@ export default function PartnerSlide({ data }: { data: PartnerSlideData }) {
               ×
             </motion.span>
             <motion.div {...rise(reduced, 0.6, 16)}>
-              <Logo logo={data.partnerLogo} path="partnerLogo.src" height={72} />
+              <Logo logo={data.partnerLogo} path="partnerLogo.src" height={108} />
             </motion.div>
           </div>
           <motion.div {...rise(reduced, 0.8)} style={{ marginTop: 56 }}>

@@ -2,8 +2,8 @@
  * AICamp Melbourne — brand tokens.
  * Change colours and fonts here; every slide reads from these variables.
  *
- * TODO(brand): confirm the official AICamp blue hex and brand typeface.
- * Geist / Geist Mono (SIL OFL, bundled locally so the deck works offline) are
+ * Blues are sampled from the official AICamp logo.
+ * TODO(brand): confirm the brand typeface. Geist / Geist Mono (SIL OFL, bundled locally so the deck works offline) are
  * stand-ins until the official typeface is supplied.
  */
 @import '@fontsource-variable/geist';
@@ -11,9 +11,10 @@
 
 .aicamp {
   /* Brand */
-  --ac-blue: #2f6bff;            /* AICamp blue (confirm official hex) */
-  --ac-blue-soft: rgba(47, 107, 255, 0.16);
-  --ac-blue-glow: rgba(47, 107, 255, 0.35);
+  --ac-blue: #257eba;            /* AICamp blue — sampled from the official logo mark */
+  --ac-blue-deep: #11428b;       /* AICamp deep blue — logo mark */
+  --ac-blue-soft: rgba(37, 126, 186, 0.16);
+  --ac-blue-glow: rgba(37, 126, 186, 0.4);
 
   /* Surfaces — near-black navy */
   --ac-bg: #05070f;
@@ -92,7 +93,7 @@
 
 /* Edit mode affordances */
 .aicamp-editable {
-  outline: 1px dashed rgba(47, 107, 255, 0.55);
+  outline: 1px dashed rgba(37, 126, 186, 0.55);
   outline-offset: 6px;
   border-radius: 4px;
   cursor: text;
@@ -101,7 +102,7 @@
 }
 .aicamp-editable:focus {
   outline: 2px solid var(--ac-blue);
-  background: rgba(47, 107, 255, 0.08);
+  background: rgba(37, 126, 186, 0.08);
 }
 .aicamp-editable:empty::before {
   content: '+ ' attr(data-placeholder);

@@ -12,7 +12,7 @@ export const melbourne202612: EventDeck = {
   title: 'AICamp Melbourne — December 2026',
   footer: 'AICamp Melbourne · December 2026',
   logo: {
-    src: 'brand/aicamp-logo.svg', // TODO: add the official AICamp logo file here
+    src: 'brand/aicamp-logo-dark-bg.png', // reversed for dark backgrounds; original: brand/aicamp-logo-original.png
     alt: 'AICamp logo',
     fallbackText: 'AICamp',
   },
@@ -69,7 +69,7 @@ export const melbourne202612: EventDeck = {
       eyebrow: 'Partnership',
       title: 'Building together.',
       partnerLogo: {
-        src: 'partners/natural-velocity.svg', // TODO: add Natural Velocity logo file
+        src: 'partners/natural-velocity.png',
         alt: 'Natural Velocity logo',
         fallbackText: 'Natural Velocity',
       },

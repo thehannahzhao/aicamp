@@ -201,7 +201,7 @@ function Backdrop({ lineArtOpacity }: { lineArtOpacity: number }) {
   return (
     <div className="absolute inset-0 pointer-events-none" aria-hidden>
       <div className="absolute inset-0" style={{ background: 'radial-gradient(120% 90% at 50% 0%, var(--ac-bg-2) 0%, var(--ac-bg) 60%)' }} />
-      <div className="absolute" style={{ width: 1400, height: 900, left: 760, top: -520, background: 'radial-gradient(closest-side, rgba(47,107,255,0.16), transparent)' }} />
+      <div className="absolute" style={{ width: 1400, height: 900, left: 760, top: -520, background: 'radial-gradient(closest-side, rgba(37,126,186,0.18), transparent)' }} />
       <div
         className="absolute inset-0"
         style={{
