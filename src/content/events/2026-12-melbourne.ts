@@ -65,8 +65,7 @@ export const melbourne202612: EventDeck = {
       section: '04 · Thank you',
       eyebrow: 'Community',
       title: 'Thank you.',
-      message:
-        'To our speakers, volunteers, community members and partners — thank you for sharing your time, knowledge and energy to make AICamp Melbourne a welcoming place to learn, build and connect.',
+      message: 'Thank you for sharing your time, knowledge and energy.',
       groups: [
         {
           label: 'Organising team',
@@ -100,8 +99,7 @@ export const melbourne202612: EventDeck = {
         alt: 'Natural Velocity logo',
         fallbackText: 'Natural Velocity',
       },
-      description:
-        'AICamp Melbourne and Natural Velocity have worked together to host technical meetups at the Natural Velocity AI Learning Centre, creating opportunities for developers, researchers and founders to learn from experts, exchange ideas and build connections.',
+      description: 'Technical meetups, hosted at the Natural Velocity AI Learning Centre.',
       highlights: [
         'A space for technical talks, real-world AI discussions and knowledge sharing',
         'Opportunities for engineers, researchers and founders to meet and collaborate',
