@@ -2,7 +2,7 @@
 
 An animated 1920×1080 (16:9) React presentation for AICamp Melbourne meetups. It is built on the [AutoDeck](https://github.com/Hundia/AutoDeck) template (MIT).
 
-**Slides:** Opening · 2026 photo recap · Community thank-you · Natural Velocity partnership · Panel (John McGiffin & Nadine "Noodles" Groves) · Tech talks (Vinh Loi Chau, Paul Baker)
+**Slides:** Opening · 2026 photo recap (2 slides) · Community thank-you · Natural Velocity partnership · Panel (John McGiffin & Nadine "Noodles" Groves) · Tech talks (Vinh Loi Chau, Paul Baker)
 
 ## Run it on your laptop
 

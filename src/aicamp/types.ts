@@ -113,6 +113,7 @@ export interface PanelSlideData extends BaseSlide {
   topic?: string;
   /** 2–4 panelists. */
   panelists: Panelist[];
+  moderator?: LinkRef;
   howToAsk?: LinkRef;
 }
 

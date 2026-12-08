@@ -36,10 +36,10 @@ export default function OpeningSlide({ data }: { data: OpeningSlideData }) {
               <motion.div
                 key={i}
                 variants={staggerChild(reduced, 10)}
-                style={{ padding: '24px 56px 0 0', marginRight: 56, borderRight: i < data.details!.length - 1 ? '1px solid var(--ac-line)' : undefined }}
+                style={{ flex: 'none', padding: '24px 48px 0 0', marginRight: 48, borderRight: i < data.details!.length - 1 ? '1px solid var(--ac-line)' : undefined }}
               >
                 <Text as="dt" path={`details.${i}.label`} value={d.label} className="ac-mono" style={{ fontSize: 16, display: 'block' }} />
-                <Text as="dd" path={`details.${i}.value`} value={d.value} style={{ fontSize: 28, margin: '10px 0 0', color: 'var(--ac-text)', display: 'block' }} />
+                <Text as="dd" path={`details.${i}.value`} value={d.value} style={{ fontSize: 27, lineHeight: 1.4, margin: '10px 0 0', color: 'var(--ac-text)', display: 'block', whiteSpace: 'pre' }} />
               </motion.div>
             ))}
           </motion.dl>

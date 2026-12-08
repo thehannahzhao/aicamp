@@ -17,11 +17,17 @@ export default function PanelSlide({ data }: { data: PanelSlideData }) {
             <span className="ac-pill"><span className="ac-dot" /><Text path="eyebrow" value={data.eyebrow} /></span>
           </motion.div>
           <motion.div {...rise(reduced, 0.2)} style={{ marginTop: 36 }}>
-            <Text as="h2" path="title" value={data.title} className="ac-h1" style={{ margin: 0, fontSize: 104 }} />
+            <Text as="h2" path="title" value={data.title} className="ac-h1" style={{ margin: 0, fontSize: 72, lineHeight: 1.04 }} />
           </motion.div>
           <motion.div {...rise(reduced, 0.35)} style={{ marginTop: 28 }}>
             <Text as="p" path="topic" value={data.topic} className="ac-body" style={{ margin: 0, fontSize: 34 }} />
           </motion.div>
+          {data.moderator && (
+            <motion.div {...rise(reduced, 0.9, 8)} style={{ marginTop: 56, paddingTop: 28, borderTop: '1px solid var(--ac-line)' }}>
+              <Text as="div" path="moderator.label" value={data.moderator.label} className="ac-mono" style={{ fontSize: 16 }} />
+              <Text as="div" path="moderator.value" value={data.moderator.value} style={{ fontSize: 26, lineHeight: 1.4, color: 'var(--ac-text)', marginTop: 10, whiteSpace: 'pre-line' }} />
+            </motion.div>
+          )}
           {data.howToAsk && (
             <motion.div {...rise(reduced, 1, 8)} style={{ marginTop: 56, paddingTop: 28, borderTop: '1px solid var(--ac-line)' }}>
               <Text as="div" path="howToAsk.label" value={data.howToAsk.label} className="ac-mono" style={{ fontSize: 16 }} />

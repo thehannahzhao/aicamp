@@ -13,7 +13,7 @@ const LAYOUTS: Record<number, [number, number, number, number][]> = {
   1: [[1, 12, 1, 6]],
   2: [[1, 7, 1, 6], [8, 5, 1, 6]],
   3: [[1, 7, 1, 6], [8, 5, 1, 3], [8, 5, 4, 3]],
-  4: [[1, 6, 1, 6], [7, 6, 1, 3], [7, 3, 4, 3], [10, 3, 4, 3]],
+  4: [[1, 8, 1, 6], [9, 4, 1, 2], [9, 4, 3, 2], [9, 4, 5, 2]],
   5: [[1, 6, 1, 6], [7, 3, 1, 3], [10, 3, 1, 3], [7, 3, 4, 3], [10, 3, 4, 3]],
   6: [[1, 5, 1, 6], [6, 4, 1, 3], [10, 3, 1, 3], [6, 3, 4, 3], [9, 2, 4, 3], [11, 2, 4, 3]],
 };
@@ -34,7 +34,7 @@ export default function PhotoRecapSlide({ data }: { data: PhotoRecapSlideData })
             <Text as="h2" path="title" value={data.title} className="ac-h1" style={{ margin: 0 }} />
           </motion.div>
           <motion.div {...rise(reduced, 0.35)} style={{ marginTop: 28 }}>
-            <Text as="p" path="subtitle" value={data.subtitle} className="ac-body" style={{ margin: 0 }} />
+            <Text as="p" path="subtitle" value={data.subtitle} className="ac-body" style={{ margin: 0, fontSize: 25 }} />
           </motion.div>
         </div>
 
@@ -54,7 +54,7 @@ export default function PhotoRecapSlide({ data }: { data: PhotoRecapSlideData })
                 transition={reduced ? { duration: 0.25 } : { duration: 1, ease: EASE, delay: 0.3 + i * 0.09 }}
               >
                 <Photo image={p} path={`photos.${i}.src`} className="absolute inset-0" radius={24} />
-                {(p.caption || i === 0) && (
+                {p.caption && (
                   <figcaption
                     className="absolute"
                     style={{ left: 16, bottom: 16, padding: '8px 14px', borderRadius: 999, background: 'rgba(5,7,15,0.72)', backdropFilter: 'blur(8px)', border: '1px solid var(--ac-line)' }}

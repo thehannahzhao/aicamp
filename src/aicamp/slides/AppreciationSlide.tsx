@@ -16,8 +16,8 @@ export default function AppreciationSlide({ data }: { data: AppreciationSlideDat
           <motion.div {...rise(reduced, 0.2)}>
             <Text as="h2" path="title" value={data.title} className="ac-h1" style={{ margin: 0, fontSize: 112 }} />
           </motion.div>
-          <motion.div {...rise(reduced, 0.35)} style={{ maxWidth: 640 }}>
-            <Text as="p" path="message" value={data.message} className="ac-body" style={{ margin: 0 }} />
+          <motion.div {...rise(reduced, 0.35)} style={{ maxWidth: 820 }}>
+            <Text as="p" path="message" value={data.message} className="ac-body" style={{ margin: 0, fontSize: 27 }} />
           </motion.div>
         </div>
 

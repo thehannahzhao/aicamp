@@ -49,7 +49,7 @@ export default function PartnerSlide({ data }: { data: PartnerSlideData }) {
         {/* Story */}
         <div className="flex flex-col justify-center">
           <motion.div {...rise(reduced, 0.7)}>
-            <Text as="p" path="description" value={data.description} style={{ margin: 0, fontSize: 36, lineHeight: 1.4, letterSpacing: '-0.015em', color: 'var(--ac-text)' }} />
+            <Text as="p" path="description" value={data.description} style={{ margin: 0, fontSize: 31, lineHeight: 1.42, letterSpacing: '-0.015em', color: 'var(--ac-text)' }} />
           </motion.div>
           {data.highlights && data.highlights.length > 0 && (
             <motion.ul
